@@ -21,4 +21,6 @@ Tips：
 Ⅲ不同的打印耗材的冷却收缩率不一样，故还是得根据实际情况来调节底孔大小的。这篇开源帖内也把SW源文件给出来了（https://github.com/LightQuantum211/114f450-Small-Newtonian-Reflector-Upgrade-Parts/commit/c95bed10d104583419a429cd6f7e017a28b45ac2
 ）同好们可以根据打出来的零件再自己调调
 
+Ⅳ调焦桶是M42×1的螺距，和市面上天文相机的M42×0.75螺距不一样，需要买转接环！
+
 制作不易，给个⭐吧，红豆泥阿里嘎多🥰
