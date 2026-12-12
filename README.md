@@ -1,5 +1,7 @@
 # 114f3.95-Small-Newtonian-Reflector-Upgrade-Parts
 
+Turning the Celestron Omni 114 f/3.95 into a lightweight, grab-and-go deep-sky imaging rig.
+
 出门打野不想带小黑，于是想着做一个114小牛反做主力镜
 
 镜子用的是星特朗Omni114f3.95抛物面牛反（Orion114f3.95同型号）
