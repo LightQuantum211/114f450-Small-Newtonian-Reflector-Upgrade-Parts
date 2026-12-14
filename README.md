@@ -6,6 +6,8 @@
 
 镜子用的是星特朗Omni114f3.95抛物面牛反（Orion114f3.95同型号）
 
+<img width="3072" height="4096" alt="全貌" src="https://github.com/user-attachments/assets/50c49ece-585a-4cab-88b5-7112bbe94f03" />
+
 # 主要改装的方面如下
 
 ⚙️把原装的超大空程塑料调焦座换成了螺旋式调焦座，载重能力强，微调能力也不错。底座换成了特制的打印件，经过试验可以较稳定地承载相机
